@@ -34,7 +34,7 @@ CFLAGS += -DEPD_IO='"${EPD_IO}"'
 LDFLAGS += ${FUSE_LDFLAGS}
 LDFLAGS += -lrt
 ifeq ($(PLATFORM),../RaspberryPi)
-LDFLAGS += -L/opt/vc/lib -lbcm_host
+LDFLAGS += -L/opt/vc/lib
 endif
 
 RM = rm -f
