@@ -32,7 +32,6 @@
 #include <unistd.h>
 #include <err.h>
 
-#include <bcm_host.h>
 #include "gpio.h"
 
 // register addresses in Rasberry PI
@@ -243,7 +242,7 @@ bool GPIO_setup() {
 
 	uint32_t base_address = 0;
 
-	base_address = bcm_host_get_peripheral_address();
+	base_address = V2_BCM_PERIPHERALS_ADDRESS; // harcoded to V2_BCM_PERIPHERALS_ADDRESS due to I have RPI 3B.
 
 	const char *memory_device = "/dev/mem";
 
